@@ -26,20 +26,46 @@
     <link rel="stylesheet" href="eventos.css">
     <link rel="icon" href="resources/favicon.ico" type="image/x-icon">
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,400;0,600;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+    <!-- Fuentes del menú de invierno -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Patrick+Hand+SC&display=swap" rel="stylesheet">
 </head>
 <body>
 
 <!-- ======== COPIA DESDE AQUÍ (y el bloque <style> de arriba) ======== -->
 <div class="dg-menu" id="menu">
+
+  <!-- Botón llamativo de temporada -->
+  <div class="dg-winter-cta-wrap">
+    <a class="dg-winter-cta" href="#invierno">
+      <span class="dg-winter-cta__flake" aria-hidden="true">❄</span>
+      <span class="dg-winter-cta__text">
+        <span class="dg-winter-cta__kicker">¡Nuevo! por temporada</span>
+        <span class="dg-winter-cta__title">Menú de invierno</span>
+      </span>
+      <span class="dg-winter-cta__flake" aria-hidden="true">❄</span>
+    </a>
+  </div>
+
   <nav class="dg-nav" aria-label="Categorías del menú">
+    <a href="#invierno" class="dg-nav-winter">Invierno ✦</a>
     <a href="#calientes">Calientes</a>
     <a href="#frias">Frías</a>
     <a href="#alimentos">Alimentos</a>
     <a href="#postres">Postres</a>
   </nav>
 
+  <!-- ======== MENÚ DE INVIERNO (temporada decembrina) ======== -->
+  <section class="dg-section dg-winter" id="invierno" aria-labelledby="invierno-titulo">
+    <h3 id="invierno-titulo" class="dg-visually-hidden">Menú de invierno</h3>
+    <img class="dg-winter-img" src="resources/menu_invierno.webp"
+         alt="Menú de invierno: Chocomenta Latte $70, frío $75. Matcha Menta Latte $70, frío $75. Galleta Kinder Bueno $45, con helado $55. Galleta S'mores $45, con helado $55. Croissant de Lomo Navideño en salsa de frutos rojos con vino $75."
+         loading="lazy" width="1600" height="2000">
+    <p class="dg-foot">Disponible por temporada, hasta agotar existencias</p>
+    <div class="dg-tiles" aria-hidden="true"></div>
+  </section>
+
   <section class="dg-section" id="calientes"><h3>bebidas calientes</h3><ul class="dg-list"><li class="dg-item"><div class="dg-name">Espresso</div><div class="dg-price">$50</div></li><li class="dg-group"><div class="dg-name">Americano</div><ul class="dg-sub"><li><span>Regular</span><b>$52</b></li><li><span>Grande</span><b>$55</b></li></ul></li><li class="dg-item"><div class="dg-name">Capuchino</div><div class="dg-price">$65</div></li><li class="dg-item"><div class="dg-name">Latte</div><div class="dg-price">$65</div></li><li class="dg-item"><div class="dg-name">Flat White</div><div class="dg-price">$60</div></li><li class="dg-item"><div class="dg-name">Caramel Latte</div><div class="dg-price">$70</div></li><li class="dg-item"><div class="dg-name">Moka</div><div class="dg-price">$70</div></li><li class="dg-item"><div class="dg-name">Matcha Latte</div><div class="dg-price">$75</div></li><li class="dg-item"><div class="dg-name">Chai Latte</div><div class="dg-price">$75</div></li><li class="dg-item"><div class="dg-name">Dirty Chai</div><div class="dg-price">$75</div></li><li class="dg-item"><div class="dg-name">Chocolate</div><div class="dg-price">$70</div></li><li class="dg-item"><div class="dg-name">Pistache Latte</div><div class="dg-price">$70</div></li><li class="dg-item"><div class="dg-name">Taro</div><div class="dg-price">$75</div></li><li class="dg-item"><div class="dg-name">Té de Sabores</div><div class="dg-price">$50</div></li><li class="dg-item"><div class="dg-name">Tisana Rosa</div><div class="dg-price">$55</div></li><li class="dg-item"><div class="dg-name">Café Filtrado<span class="dg-note">Pregunta por el método</span></div><div class="dg-price">$70</div></li></ul><p class="dg-foot">Más $5 para llevar<br>Cambia a leche vegetal por $5</p><div class="dg-tiles" aria-hidden="true"></div></section>
-  <section class="dg-section" id="frias"><h3>bebidas frías</h3><ul class="dg-list"><li class="dg-item"><div class="dg-name">Latte</div><div class="dg-price">$70</div></li><li class="dg-item"><div class="dg-name">Caramel Latte</div><div class="dg-price">$75</div></li><li class="dg-item"><div class="dg-name">Chocolate</div><div class="dg-price">$75</div></li><li class="dg-item"><div class="dg-name">Chai Latte</div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Matcha Latte</div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Matcha Lavanda<span class="dg-note">Jarabe de Lavanda y Agua Tónica</span></div><div class="dg-price">$85</div></li><li class="dg-item"><div class="dg-name">Matcha Mango</div><div class="dg-price">$85</div></li><li class="dg-item"><div class="dg-name">Dirty Chai</div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Pistache Latte</div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Café Limón y Miel</div><div class="dg-price">$70</div></li><li class="dg-group"><div class="dg-name">Espresso Tonic</div><ul class="dg-sub"><li><span>Sencillo</span><b>$65</b></li><li><span>Con jugo</span><b>$70</b></li></ul></li><li class="dg-item"><div class="dg-name">Horchata Latte</div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Té de Sabores</div><div class="dg-price">$50</div></li><li class="dg-item"><div class="dg-name">Tisana Rosa</div><div class="dg-price">$60</div></li><li class="dg-group"><div class="dg-name">Naranjada</div><ul class="dg-sub"><li><span>Natural</span><b>$55</b></li><li><span>Mineral</span><b>$60</b></li></ul></li><li class="dg-group"><div class="dg-name">Limonada</div><ul class="dg-sub"><li><span>Natural</span><b>$55</b></li><li><span>Mineral</span><b>$60</b></li></ul></li><li class="dg-item"><div class="dg-name">Limonada Rosa</div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Soda Italiana<span class="dg-note">Fresa, Kiwi o Lichi</span></div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Smoothie<span class="dg-note">Frutos Rojos, Mango o Mango Chamoy</span></div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Frappé<span class="dg-note">Café, Moka o Caramelo</span></div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Frappé Especial<span class="dg-note">Oreo, Mazapán o Taro</span></div><div class="dg-price">$90</div></li></ul><div class="dg-tiles" aria-hidden="true"></div></section>
+  <section class="dg-section" id="frias"><h3>bebidas frías</h3><ul class="dg-list"><li class="dg-item"><div class="dg-name">Latte</div><div class="dg-price">$70</div></li><li class="dg-item"><div class="dg-name">Caramel Latte</div><div class="dg-price">$75</div></li><li class="dg-item"><div class="dg-name">Chocolate</div><div class="dg-price">$75</div></li><li class="dg-item"><div class="dg-name">Chai Latte</div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Matcha Latte</div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Matcha Lavanda<span class="dg-note">Jarabe de Lavanda y Agua Tónica</span></div><div class="dg-price">$85</div></li><li class="dg-item"><div class="dg-name">Matcha Mango</div><div class="dg-price">$85</div></li><li class="dg-item"><div class="dg-name">Dirty Chai</div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Pistache Latte</div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Café Limón y Miel</div><div class="dg-price">$70</div></li><li class="dg-group"><div class="dg-name">Espresso Tonic</div><ul class="dg-sub"><li><span>Sencillo</span><b>$65</b></li><li><span>Con jugo</span><b>$70</b></li></ul></li><li class="dg-item"><div class="dg-name">Horchata Latte</div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Té de Sabores</div><div class="dg-price">$50</div></li><li class="dg-item"><div class="dg-name">Tisana Rosa</div><div class="dg-price">$60</div></li><li class="dg-group"><div class="dg-name">Naranjada</div><ul class="dg-sub"><li><span>Natural</span><b>$55</b></li><li><span>Mineral</span><b>$60</b></li></ul></li><li class="dg-group"><div class="dg-name">Limonada</div><ul class="dg-sub"><li><span>Natural</span><b>$55</b></li><li><span>Mineral</span><b>$60</b></li></ul></li><li class="dg-item"><div class="dg-name">Limonada Rosa</div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Soda Italiana<span class="dg-note">Fresa/Kiwi o Lichi</span></div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Smoothie<span class="dg-note">Frutos Rojos, Mango o Mango Chamoy</span></div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Frappé<span class="dg-note">Café, Moka o Caramelo</span></div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Frappé Especial<span class="dg-note">Oreo, Mazapán o Taro</span></div><div class="dg-price">$90</div></li></ul><div class="dg-tiles" aria-hidden="true"></div></section>
   <section class="dg-section" id="alimentos"><h3>alimentos</h3><ul class="dg-list"><li class="dg-group"><div class="dg-name">Chilaquiles</div><span class="dg-note">Salsa Roja, Verde o Frijol</span><ul class="dg-sub"><li><span>Solos</span><b>$80</b></li><li><span>Huevo</span><b>$85</b></li><li><span>Pollo</span><b>$90</b></li><li><span>Milanesa</span><b>$95</b></li></ul></li><li class="dg-group"><div class="dg-name">Enchiladas Suizas</div><span class="dg-note">Salsa Roja o Verde</span><ul class="dg-sub"><li><span>Huevo</span><b>$95</b></li><li><span>Pollo</span><b>$100</b></li></ul></li><li class="dg-group"><div class="dg-name">Enfrijoladas</div><ul class="dg-sub"><li><span>Huevo</span><b>$90</b></li><li><span>Pollo</span><b>$95</b></li></ul></li><li class="dg-group"><div class="dg-name">Huevos</div><ul class="dg-sub"><li><span>A la Mexicana</span><b>$75</b></li><li><span>Con Jamón</span><b>$80</b></li><li><span>Con Tocino</span><b>$85</b></li></ul></li><li class="dg-group"><div class="dg-name">Omelette</div><ul class="dg-sub"><li><span>Jamón y Queso</span><b>$85</b></li><li><span>Champiñones</span><b>$85</b></li></ul></li><li class="dg-item"><div class="dg-name">Orden de Papas Gajo</div><div class="dg-price">$60</div></li><li class="dg-group"><div class="dg-name">Molletes</div><ul class="dg-sub"><li><span>Sencillos</span><b>$65</b></li><li><span>Jamón</span><b>$70</b></li><li><span>Tocino</span><b>$75</b></li></ul></li><li class="dg-item"><div class="dg-name">Mollepizza<span class="dg-note">Salsa Marinara, Pepperoni y Queso</span></div><div class="dg-price">$75</div></li><li class="dg-item"><div class="dg-name">Croissant Huevo, Tocino y Miel</div><div class="dg-price">$70</div></li><li class="dg-item"><div class="dg-name">Croissant Jamón y Queso</div><div class="dg-price">$65</div></li><li class="dg-item"><div class="dg-name">Baguette Clásico<span class="dg-note">Jamón y Queso</span></div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Baguette Veggie<span class="dg-note">Champiñones Salteados y Queso</span></div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Baguette Italiano<span class="dg-note">Salsa Marinara, Pepperoni y Queso</span></div><div class="dg-price">$85</div></li><li class="dg-item"><div class="dg-name">Emparedado de Pollo Crujiente<span class="dg-note">Pan de Arándano, Cebolla Caramelizada, Queso, Lechuga y Pepino</span></div><div class="dg-price">$90</div></li><li class="dg-item"><div class="dg-name">Toast de Aguacate con Huevo<span class="dg-note">Dos piezas con Aguacate, Huevo Estrellado, Espinaca y Tomate Cherry</span></div><div class="dg-price">$85</div></li><li class="dg-group"><div class="dg-name">Torta de Chilaquiles</div><span class="dg-note">Salsa Roja, Verde o Frijol</span><ul class="dg-sub"><li><span>Solos</span><b>$60</b></li><li><span>Huevo</span><b>$65</b></li><li><span>Pollo</span><b>$70</b></li><li><span>Milanesa</span><b>$75</b></li></ul></li><li class="dg-item"><div class="dg-name">Sandwich MonteCristo<span class="dg-note">Doble Jamón, Queso Fundido, Mayonesa, Mostaza entre Pan Remojado en Huevo y Maple. Acompañado de Mermelada de Fresa</span></div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Burrito Veggie<span class="dg-note">Champiñones Salteados, Pimiento, Frijoles, Queso Monterrey, Mayonesa Chipotle y Aderezo de Aguacate</span></div><div class="dg-price">$85</div></li><li class="dg-item"><div class="dg-name">Burrito Milanesa<span class="dg-note">Milanesa, Frijoles, Queso Monterrey, Mayonesa Chipotle y Aderezo de Aguacate</span></div><div class="dg-price">$90</div></li><li class="dg-item"><div class="dg-name">Milanesa Napolitana con Papas<span class="dg-note">Salsa Marinara, Jamón y Queso Fundido</span></div><div class="dg-price">$120</div></li></ul><p class="dg-foot">Agrega Café Americano y Jugo por $55<br>Válido hasta las 13:00</p><div class="dg-tiles" aria-hidden="true"></div></section>
   <section class="dg-section" id="postres"><h3>postres</h3><ul class="dg-list"><li class="dg-item"><div class="dg-name">Croissant Dos Gardenias<span class="dg-note">Crema de Avellanas, Fresa y Crema Batida</span></div><div class="dg-price">$70</div></li><li class="dg-item"><div class="dg-name">Rol de Canela</div><div class="dg-price">$60</div></li><li class="dg-group"><div class="dg-name">Brownie</div><ul class="dg-sub"><li><span>Solo</span><b>$50</b></li><li><span>Con helado</span><b>$60</b></li></ul></li><li class="dg-item"><div class="dg-name">Pan Francés<span class="dg-note">Helado, Miel de Maple, Fresas Naturales y Crema Batida</span></div><div class="dg-price">$70</div></li><li class="dg-item"><div class="dg-name">Mostachón Lotus<span class="dg-note">Galleta Lotus y Fresa</span></div><div class="dg-price">$80</div></li><li class="dg-item"><div class="dg-name">Galleta de chocolate</div><div class="dg-price">$20</div></li><li class="dg-item"><div class="dg-name">Postre de Temporada</div><div class="dg-price">$60</div></li></ul><p class="dg-foot">Más $10 para llevar</p><div class="dg-tiles" aria-hidden="true"></div></section>
 
@@ -52,5 +78,43 @@
     <p>Visítanos en <a href="https://www.instagram.com/dosgardeniasxal" rel="noopener">@dosgardeniasxal</a></p>
   </div>
 </div>
+<!-- Nevada sutil al abrir el menú de invierno -->
+<script>
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var activo = false;
+
+  function nevar() {
+    if (reduce.matches || activo) return;
+    activo = true;
+    var capa = document.createElement('div');
+    capa.className = 'dg-snow';
+    capa.setAttribute('aria-hidden', 'true');
+    var total = window.innerWidth < 700 ? 22 : 36;
+    var maxDur = 0;
+    for (var i = 0; i < total; i++) {
+      var c = document.createElement('span');
+      c.className = 'dg-snow__flake';
+      c.textContent = Math.random() < .5 ? '❄' : '•';
+      var dur = 3.5 + Math.random() * 3;      // 3.5–6.5 s
+      var delay = Math.random() * 1.5;
+      maxDur = Math.max(maxDur, dur + delay);
+      c.style.left = (Math.random() * 100) + 'vw';
+      c.style.fontSize = (8 + Math.random() * 12) + 'px';
+      c.style.opacity = (.45 + Math.random() * .45).toFixed(2);
+      c.style.setProperty('--drift', (Math.random() * 80 - 40) + 'px');
+      c.style.animationDuration = dur + 's';
+      c.style.animationDelay = delay + 's';
+      capa.appendChild(c);
+    }
+    document.body.appendChild(capa);
+    setTimeout(function () { capa.remove(); activo = false; }, (maxDur + .3) * 1000);
+  }
+
+  document.querySelectorAll('a[href="#invierno"]').forEach(function (a) {
+    a.addEventListener('click', nevar);
+  });
+})();
+</script>
 </body>
 </html>
